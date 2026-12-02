@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Service name="s" id="foo">
 	<InPort name="in1" port="1"/>
-	<InPort name="in2" port="2"/>
 	<OutPort name="out1" port="3"/>
 </Service>
